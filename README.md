@@ -23,10 +23,7 @@ Cucumber para cypress:
 ```
 npm i cypress-cucumber-preprocessor
 ```
-Para mochawesome reporter:
-```
-npm install --save-dev cypress-mochawesome-reporter
-```
+
 ## Ejecución de las pruebas
 Para ejecutar en Chrome:
 - Con browser
@@ -47,11 +44,11 @@ npm run cypress:open:firefox:tst
 npm run cypress:ci:firefox:tst
 ```
 ## Capturas de pantalla
-Podes encontrar las capturas de pantalla en: cypress/reports/html/screenshots
+Podes encontrar las capturas de pantalla en: cypress/screenshots
 
-## Reporte html
+## Reporte XML
 Solo se creara cuando ejecutes los test en headless mode.  
-Podes encontrar el reporte html en: cypress/reports/html/index.html
+Podes encontrar el reporte xml en: cypress/results/results.xml y xunit.xml
 
 ## Documentación
 Podrá encontrar el test plan junto con casos de pruebas y bug reports en la carpeta doc.

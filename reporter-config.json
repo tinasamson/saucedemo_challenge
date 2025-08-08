@@ -1,0 +1,12 @@
+{
+  "reporterEnabled": "mocha-junit-reporter, cypress-multi-reporters",
+  "mochaJunitReporterReporterOptions": {
+    "mochaFile": "cypress/results/results.xml"
+  },
+  "cypressMultiReportersReporterOptions": {
+    "reportDir": "cypress/results",
+    "overwrite": false,
+    "html": false,
+    "json": true
+  }
+}
