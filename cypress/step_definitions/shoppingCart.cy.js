@@ -75,6 +75,12 @@ Then("{int} products is added to the shopping cart", (numProd) => {
       expect(cartProductDescription).to.eq(productDescription);
     });
   });
+
+  cy.get("@cartProductPrice").then((cartProductPrice) => {
+    cy.get("@productPrice").then((productPrice) => {
+      expect(cartProductPrice).to.eq(productPrice);
+    });
+  });
 });
 
 And("the user clicks on the {string} button", (buttonName) => {
