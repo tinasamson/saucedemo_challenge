@@ -52,3 +52,6 @@ Podes encontrar las capturas de pantalla en: cypress/reports/html/screenshots
 ## Reporte html
 Solo se creara cuando ejecutes los test en headless mode.  
 Podes encontrar el reporte html en: cypress/reports/html/index.html
+
+## Documentación
+Podrá encontrar el test plan junto con casos de pruebas y bug reports en la carpeta doc.
