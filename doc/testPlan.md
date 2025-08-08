@@ -50,22 +50,22 @@ Excluye:
 ### 1.6. Casos de prueba
 |ID | Título | Descripción | Automatizado|
 |---|--------|-------------|-------------|
-| 1 | Login exitoso | Con un usuario registrado hacer login con credenciales correctas | |
-| 2 | Login con contraseña incorrecta | Con un usuario registrado hacer login con usuario correcto y contraseña incorrecta | |
-| 3 | Login con usuario incorrecto | Con un usuario registrado hacer login con usuario incorrecto y contraseña correcta | |
-| 4 | Login con usuario inexistente | Completar el login con credenciales inexistentes | |
-| 5 | Login con usuario bloqueado | Con un usuario bloqueado hacer login | |
-| 6 | Login con usuario vacío | Loguearse solo con la contraseña | |
-| 7 | Login con contraseña vacía | Loguearse solo con el usuario | |
-| 8 | Login sin credenciales | Loguearse sin completar los campos de usuario y contraseña | |
-| 9 | Agregar 1 producto al carrito | Agregar un producto al carrito y validar su nombre, descripción y precio| |
-| 10 | Agregar varios productos al carrito | Agregar varios productos al carrito y validar su nombre, descripción y precio |
-| 11 | Eliminar todos los producto del carrito | Eliminar todos los productos agregado en el carrito de compras |
-| 12 | Eliminar 1 producto de varios productos en el carrito de compra |  Eliminar un solo producto en el listado de productos agregados del carrito de compras.|
-| 13 | Eliminar productos del carrito desde la página de los productos | Tocar el botón de eliminar producto del carrito desde la página de los productos | |
-| 14 | Continuar compra con carrito vacío | Desde el carrito de compra hacer clic en el botón de continuar comprado para volver a la página de los productos | |
-| 15 | Continuar compra con productos en el carrito | Con el carrito con productos hacer clic en continuar comprado para volver a la página de los productos| |
-| 16 | Carrito vacío |El carrito se encuentra vacío al loguearse y sin haber agregado ningún producto ||
+| 1 | Login exitoso | Con un usuario registrado hacer login con credenciales correctas | si |
+| 2 | Login con contraseña incorrecta | Con un usuario registrado hacer login con usuario correcto y contraseña incorrecta |si |
+| 3 | Login con usuario incorrecto | Con un usuario registrado hacer login con usuario incorrecto y contraseña correcta |no |
+| 4 | Login con usuario inexistente | Completar el login con credenciales inexistentes |no |
+| 5 | Login con usuario bloqueado | Con un usuario bloqueado hacer login |no |
+| 6 | Login con usuario vacío | Loguearse solo con la contraseña | no |
+| 7 | Login con contraseña vacía | Loguearse solo con el usuario | no |
+| 8 | Login sin credenciales | Loguearse sin completar los campos de usuario y contraseña | no |
+| 9 | Agregar 1 producto al carrito | Agregar un producto al carrito y validar su nombre, descripción y precio| si |
+| 10 | Agregar varios productos al carrito | Agregar varios productos al carrito y validar su nombre, descripción y precio | no |
+| 11 | Eliminar todos los producto del carrito | Eliminar todos los productos agregado en el carrito de compras | no |
+| 12 | Eliminar 1 producto de varios productos en el carrito de compra |  Eliminar un solo producto en el listado de productos agregados del carrito de compras.| no |
+| 13 | Eliminar productos del carrito desde la página de los productos | Tocar el botón de eliminar producto del carrito desde la página de los productos | no |
+| 14 | Continuar compra con carrito vacío | Desde el carrito de compra hacer clic en el botón de continuar comprado para volver a la página de los productos | si |
+| 15 | Continuar compra con productos en el carrito | Con el carrito con productos hacer clic en continuar comprado para volver a la página de los productos| no |
+| 16 | Carrito vacío |El carrito se encuentra vacío al loguearse y sin haber agregado ningún producto |no|
 
 ### 1.7. Cronograma
 

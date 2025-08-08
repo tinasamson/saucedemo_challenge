@@ -10,7 +10,7 @@ Para Windows descargar desde la página oficial.
 Se utilizo versión de node 18.19.1 y versión de npm 9.2.0 
 
 ## Dependencias
-Para instalar las dependencias de este projecto, haga:
+Para instalar las dependencias de este projecto, dentro de la carpeta saucedemo_challenge haga:
 ```
 npm install
 ```
@@ -52,3 +52,6 @@ Podes encontrar el reporte xml en: cypress/results/results.xml y xunit.xml
 
 ## Documentación
 Podrá encontrar el test plan junto con casos de pruebas y bug reports en la carpeta doc.
+
+## Nota adicionales
+El test para validar una api de mercadolibre abriendo el browser me funciona pero al ejercutarlo headless da un 403: Forbidden.

@@ -5,7 +5,6 @@ module.exports = defineConfig({
     setupNodeEvents(on, config) {
       return require("./cypress/plugins/index.js")(on, config);
     },
-    baseUrl: "https://www.saucedemo.com/",
     defaultCommandTimeout: 10000,
     viewportWidth: 1920,
     viewportHeight: 1080,
@@ -17,7 +16,7 @@ module.exports = defineConfig({
     screenshotOnRunFailure: true,
     screenshotsFolder: "cypress/screenshots",
     retries: {
-      runMode: 1,
+      runMode: 0,
       openMode: 0,
     },
     reporter: "cypress-multi-reporters",
@@ -25,18 +24,25 @@ module.exports = defineConfig({
       configFile: "reporter-config.json",
     },
     env: {
+      baseUrl: "https://www.saucedemo.com/",
       accounts: {
         standard_user: {
           user: "standard_user",
           password: "secret_sauce",
         },
+        problem_user: {
+          user: "problem_user",
+          password: "secret_sauce",
+        },
       },
-      routes: {
-        product_page: "/inventory.html",
-      },
+      api: "https://www.mercadolibre.com.ar/menu/departments",
       error_message: {
         wrong_credentials:
           "Epic sadface: Username and password do not match any user in this service",
+      },
+      routes: {
+        product_page: "/inventory.html",
+        shopping_cart: "/cart.html",
       },
     },
   },

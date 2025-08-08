@@ -1,7 +1,8 @@
 import { Given, When, Then, And } from "cypress-cucumber-preprocessor/steps";
 
 Given("the user visits saucedemo webpage", () => {
-  cy.visit("/");
+  const baseUrl = Cypress.env("baseUrl");
+  cy.visit(`${baseUrl}`);
 });
 
 When("the user logs in with {string} and {string}", (user, password) => {

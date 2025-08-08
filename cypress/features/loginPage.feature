@@ -1,4 +1,4 @@
-Feature: LoginPage
+Feature: Login page
   The user wants to be able to login to the saucedemo website
   Scenario Outline: User logs in with <invalid credentials>
     Given the user visits saucedemo webpage

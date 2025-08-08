@@ -23,3 +23,8 @@
 //
 // -- This will overwrite an existing command --
 // Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
+
+Cypress.Commands.add("randomNum", (number) => {
+  let randomNum = Math.floor(Math.random() * number);
+  return randomNum;
+});
